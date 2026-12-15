@@ -4,7 +4,7 @@
 
 **AiScanBar** puts Circle to Search, live screen translation, smart screenshots, MP4 screen recording with Live Privacy Blur, offline Whisper speech-to-text, QR tools, and music recognition one shortcut away on Windows 10 & 11.
 
-[![Get it from Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/YOUR-STORE-APP-ID)
+[![Get it from Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9P477JBDP57G)
 
 ---
 
